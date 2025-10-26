@@ -1,0 +1,5 @@
+# Nmap 7.98 scan initiated Sun Oct 26 11:09:45 2025 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sn -oN outputs\\discovery.txt localhost
+Nmap scan report for localhost (127.0.0.1)
+Host is up.
+Other addresses for localhost (not scanned): ::1
+# Nmap done at Sun Oct 26 11:09:45 2025 -- 1 IP address (1 host up) scanned in 0.27 seconds
